@@ -38,6 +38,6 @@ Contributions to the project are welcome! If you have ideas for improvements, ne
 
 ## Contact
 
-For questions or inquiries, please contact [thecoderblue7] at [onyeakagbularissa@gmail.com].
+For questions or inquiries, please contact [@thecoderblue7] at [onyeakagbularissa@gmail.com].
 
 
